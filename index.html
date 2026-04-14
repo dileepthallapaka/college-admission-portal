@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Nex-Gen University | Official Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+  
+<body>
+
+<!-- WEBSITE -->
+<div id="website">
+
+<nav>
+<div class="logoBox">
+<h2>Nex-Gen University</h2>
+</div>
+<div>
+<button onclick="openAdmission()">Admission</button>
+<button onclick="openLogin()">Login</button>
+</div>
+</nav>
+
+<div class="hero">
+<h1>Welcome to Nex-Gen University</h1>
+<p>Innovation | Excellence | Global Future</p>
+</div>
+
+<!-- STUDENT ACHIEVEMENTS -->
+<section>
+<h2>Student Achievements</h2>
+<div class="cards">
+<div class="card">🏆 120+ University Rank Holders</div>
+<div class="card">🎓 98% Placement Record</div>
+<div class="card">🌍 International Exchange Programs</div>
+</div>
+</section>
+
+<!-- INFRASTRUCTURE -->
+<section>
+<h2>Infrastructure</h2>
+<div class="cards">
+<div class="card">
+<h3>📱 Smart Digital Classrooms</h3>
+<p>Interactive smart boards & projectors</p>
+<button class="cardBtn" onclick="openPhotoModal('classroom', 'Smart Digital Classrooms', 'https://cdn.prod.website-files.com/68afcab0e1cc65d5696098ac/69a6de33656111331f76cba9_69a522fd16b5134fb7018555_683d9279d34afe250bb796d4_Roombr10051%2525201%252520-%252520Version%2525201.jpeg', 'Modern classrooms with 4K projectors, interactive smart boards')">
+<i class="fas fa-eye"></i> View Photos
+</button>
+</div>
+<div class="card">
+<h3>🔬 Advanced Research Labs</h3>
+<p>State-of-the-art equipment</p>
+<button class="cardBtn" onclick="openPhotoModal('lab', 'Research Labs', 'https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80', 'Cutting-edge research labs with latest scientific equipment')">
+<i class="fas fa-eye"></i> View Photos
+</button>
+</div>
+<div class="card">
+<h3>📚 50,000+ Books Library</h3>
+<p>Digital & physical collection</p>
+<button class="cardBtn" onclick="openPhotoModal('library', 'Central Library', 'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80', 'Spacious library with 50K+ books, digital archives')">
+<i class="fas fa-eye"></i> View Photos
+</button>
+</div>
+<div class="card">
+<h3>🏠 Modern Hostel & Cafeteria</h3>
+<p>Comfortable living spaces</p>
+<button class="cardBtn" onclick="openPhotoModal('hostel', 'Hostel Facilities', 'https://img.cofynd.com/images/latest_images_2024/1c41d92061c9741a5724ea6db7b62e8bc1e75e74.webp', 'Modern AC hostels with multi-cuisine cafeteria')">
+<i class="fas fa-eye"></i> View Photos
+</button>
+</div>
+</div>
+</section>
+
+<!-- PLACEMENTS -->
+<section>
+<h2>Placements</h2>
+<div class="cards">
+<div class="card">
+<h3>🏢 300+ Companies Visited</h3>
+<p>Top MNCs recruit every year</p>
+<button class="cardBtn" onclick="openPhotoModal('companies', 'Campus Recruitment', 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80', '300+ companies visited campus for placements')">
+<i class="fas fa-building"></i> View Companies
+</button>
+</div>
+<div class="card">
+<h3>🥇 Highest Package ₹24 LPA</h3>
+<p><b>Ashok Kumar</b> - Amazon SDE</p>
+<button class="cardBtn" onclick="openPhotoModal('highest', 'Success Story', 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80', 'Ashok secured 24LPA package at Amazon')">
+<i class="fas fa-trophy"></i> Success Story
+</button>
+</div>
+<div class="card">
+<h3>🏆 Top Recruiters</h3>
+<p>Amazon | TCS | Infosys</p>
+<button class="cardBtn" onclick="openRecruitersModal()">
+<i class="fas fa-briefcase"></i> Recruiters Details
+</button>
+</div>
+</div>
+</section>
+
+<!-- CAMPUS LIFE -->
+<section>
+<h2>Campus Life</h2>
+<div class="cards">
+<div class="card">
+<h3>🎉 Cultural & Tech Fests</h3>
+<p>Annual college festivals</p>
+<button class="cardBtn" onclick="openPhotoModal('music', 'Music & Dance Clubs', 'https://miro.medium.com/v2/resize:fit:1400/1*DEmjwMFD4JTqtdasWJ5Reg.jpeg', 'Live college music performance')">
+<i class="fas fa-music"></i> Club Photos
+</button>
+</div>
+<div class="card">
+<h3>🎵 Music & Dance Clubs</h3>
+<p>Student cultural clubs</p>
+<button class="cardBtn" onclick="openPhotoModal('Music', 'Dance club', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-JVGCnBUxr1PzrhtD52EnSu7sOa-esubCUA&s', 'Music, Dance & Club')">
+<i class="fas fa-trophy"></i> Club Photos
+</button>
+</div>
+<div class="card">
+<h3>👥 Leadership Programs</h3>
+<p>Student leadership training</p>
+<button class="cardBtn" onclick="openPhotoModal('leadership', 'Leadership Program', 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80', 'Leadership workshops & training programs')">
+<i class="fas fa-users"></i> Program Photos
+</button>
+</div>
+</div>
+</section>
+
+<!-- SPORTS -->
+<section>
+<h2>Sports & Games</h2>
+<div class="cards">
+<div class="card">
+<h3>⚽ Cricket & Football Grounds</h3>
+<p>International standard</p>
+<button class="cardBtn" onclick="openPhotoModal('cricket', 'Sports Grounds', 'https://stpauls.ac.in/wp-content/uploads/2020/12/ground2.jpg', 'Full-size cricket & football grounds')">
+<i class="fas fa-futbol"></i> Ground Photos
+</button>
+</div>
+<div class="card">
+<h3>🏀 Basketball & Indoor</h3>
+<p>Multi-sport indoor stadium</p>
+<button class="cardBtn" onclick="openPhotoModal('basketball', 'Basketball Court', 'https://png.pngtree.com/thumb_back/fw800/background/20251208/pngtree-indoor-basketball-court-with-polished-wooden-floor-and-beams-image_20769094.webp', 'Indoor basketball court & facilities')">
+<i class="fas fa-basketball-ball"></i> Court Photos
+</button>
+</div>
+<div class="card">
+<h3>🥇 Inter-College Tournaments</h3>
+<p>Kabaddi, Volleyball, Chess</p>
+<button class="cardBtn" onclick="openPhotoModal('tournament', 'Sports Tournaments', 'https://ourguwahati.com/wp-content/uploads/2026/01/Clash-Disrupts-Inter-College-Kabaddi-Match-in-Guwahati.webp', 'Inter-college sports tournaments')">
+<i class="fas fa-medal"></i> Tournament Pics
+</button>
+</div>
+</div>
+</section>
+
+<!-- FACULTY -->
+<section>
+<h2>Best Faculty</h2>
+<div class="cards">
+<div class="card">Dr. Rajesh Sharma – AI Expert</div>
+<div class="card">Dr. Sneha Reddy – Data Science</div>
+<div class="card">Dr. Arjun Verma – Cyber Security</div>
+<div class="card">Dr. Kavya Nair – Cloud Computing</div>
+</div>
+</section>
+
+<!-- STUDENT REVIEWS -->
+<section>
+<h2>Student Reviews</h2>
+<div class="cards">
+<div class="card reviewCard">
+<p>"Excellent faculty and placements support!"</p>
+<b>- Anjali</b>
+</div>
+<div class="card reviewCard">
+<p>"Infrastructure and campus life are amazing."</p>
+<b>- Rohan</b>
+</div>
+<div class="card reviewCard">
+<p>"Best decision joining Nex-Gen University."</p>
+<b>- Priya</b>
+</div>
+</div>
+</section>
+
+<section class="contact">
+<h2>Contact Us</h2>
+<p>Email: nexgenuniversity@gmail.com</p>
+<p>Phone: +91 6258741395</p>
+<br>
+<a href="#">Instagram</a>
+<a href="#">Twitter</a>
+<a href="#">LinkedIn</a>
+</section>
+
+</div>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal">
+<div class="loginBox">
+<h2>Student Login</h2>
+<input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+<button onclick="login()">Login</button>
+</div>
+</div>
+
+<!-- ADMISSION MODAL -->
+<div id="admissionModal">
+<div class="admissionBox">
+<h2>🎓 New Admission Form</h2>
+<p class="admissionSubtitle">Join Nex-Gen University Today!</p>
+
+<input type="text" id="admissionName" placeholder="Full Name *">
+<input type="email" id="admissionEmail" placeholder="Gmail ID *">
+
+<select id="admissionBranch" onchange="updateSpecializations()">
+<option value="">Select Branch *</option>
+<option value="cse">CSE</option>
+<option value="ece">ECE</option>
+<option value="civil">Civil</option>
+<option value="mechanical">Mechanical</option>
+</select>
+
+<select id="admissionSpecialization" onchange="updateFeeStructure()">
+<option value="">Select Specialization *</option>
+</select>
+
+<textarea id="admissionSpecs" placeholder="Course Specifications/Preferences (Optional)"></textarea>
+
+<div class="fee-info">
+<strong>Fee Structure:</strong>
+<p id="feeText">Please select branch and specialization to view fee details.</p>
+</div>
+
+<button onclick="submitAdmission()">Submit Application</button>
+<button onclick="closeAdmission()" class="secondaryBtn">Cancel</button>
+</div>
+</div>
+
+<!-- PHOTO MODAL -->
+<div id="photoModal" class="photoModal">
+<span class="closeBtn" onclick="closePhotoModal()">&times;</span>
+<div class="modalContent">
+<img id="modalImg" class="modalImg" src="">
+<h2 id="modalTitle"></h2>
+<p id="modalDesc"></p>
+<button class="cardBtn" onclick="closePhotoModal()">Close</button>
+</div>
+</div>
+
+<!-- RECRUITERS MODAL -->
+<div id="recruitersModal" class="photoModal">
+<span class="closeBtn" onclick="closeRecruitersModal()">&times;</span>
+<div class="modalContent" style="max-width:800px;">
+<h2>🏆 Top Recruiters</h2>
+<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:25px; margin:20px 0;">
+<div style="text-align:center; padding:20px;">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Amazon_logo_plain.svg" style="width:80px; height:80px; margin-bottom:10px;">
+<h3>Amazon</h3>
+<p><b>200+ offers</b><br>SDE, Data Analyst roles</p>
+</div>
+<div style="text-align:center; padding:20px;">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/TCS_Logo.svg" style="width:80px; height:80px; margin-bottom:10px;">
+<h3>TCS</h3>
+<p><b>500+ hires</b><br>Digital, Ninja, Prime</p>
+</div>
+<div style="text-align:center; padding:20px;">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Infosys_Logo.svg" style="width:80px; height:80px; margin-bottom:10px;">
+<h3>Infosys</h3>
+<p><b>300+ roles</b><br>System Engineer</p>
+</div>
+</div>
+<button class="cardBtn" onclick="closeRecruitersModal()">Close</button>
+</div>
+</div>
+
+<!-- LOADING -->
+<div id="loading">
+<div class="loader"></div>
+<p>Loading Student Dashboard...</p>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard">
+<div class="dashboardContainer">
+<div class="sidebar">
+<h3>Dashboard</h3>
+<button onclick="showSection('profile')">Profile</button>
+<button onclick="showSection('attendance')">Attendance</button>
+<button onclick="showSection('fees')">Fees</button>
+<button onclick="showSection('courses')">Courses</button>
+<button onclick="showSection('marks')">Marks</button>
+<button onclick="showSection('backlogs')">Backlogs</button>
+<button onclick="showSection('timetable')">Timetable</button>
+<button onclick="showSection('exam')">Exam Details</button>
+<button onclick="showSection('remarks')">Remarks</button>
+<button onclick="logout()">Logout</button>
+</div>
+
+<div class="main">
+<div class="topbar">
+<h3>Student Portal</h3>
+<div class="profile">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<span>Rahul Kumar | 24B11DS001</span>
+</div>
+</div>
+
+<div class="content">
+<div id="profile" class="sectionBox active">
+  <h3 class="dashboardCardTitle">Student Profile</h3>
+
+  <div class="infoGrid">
+    <div class="infoCard">
+      <h4>Student Name</h4>
+      <p>Rahul Kumar</p>
+    </div>
+
+    <div class="infoCard">
+      <h4>Student ID</h4>
+      <p>24B11DS001</p>
+    </div>
+
+    <div class="infoCard">
+      <h4>Branch</h4>
+      <p>CSE</p>
+    </div>
+
+    <div class="infoCard">
+      <h4>Year</h4>
+      <p>2nd Year</p>
+    </div>
+
+    <div class="infoCard">
+      <h4>Section</h4>
+      <p>A</p>
+    </div>
+
+    <div class="infoCard">
+      <h4>CGPA</h4>
+      <p>8.6</p>
+    </div>
+  </div>
+</div>
+ 
+<div id="attendance" class="sectionBox">
+  <h3 class="dashboardCardTitle">Attendance Overview</h3>
+
+  <div class="attendanceTable">
+    <div class="attendanceRow">
+      <div class="attendanceSubject">Data Structures</div>
+      <div class="attendanceBarBox">
+        <div class="attendanceBar" style="width:92%;">92%</div>
+      </div>
+    </div>
+
+    <div class="attendanceRow">
+      <div class="attendanceSubject">Operating Systems</div>
+      <div class="attendanceBarBox">
+        <div class="attendanceBar" style="width:88%;">88%</div>
+      </div>
+    </div>
+
+    <div class="attendanceRow">
+      <div class="attendanceSubject">DBMS</div>
+      <div class="attendanceBarBox">
+        <div class="attendanceBar" style="width:90%;">90%</div>
+      </div>
+    </div>
+
+    <div class="attendanceRow">
+      <div class="attendanceSubject">Artificial Intelligence</div>
+      <div class="attendanceBarBox">
+        <div class="attendanceBar" style="width:85%;">85%</div>
+      </div>
+    </div>
+
+    <div class="attendanceRow">
+      <div class="attendanceSubject">Computer Networks</div>
+      <div class="attendanceBarBox">
+        <div class="attendanceBar" style="width:84%;">84%</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="fees" class="sectionBox">
+  <h3 class="dashboardCardTitle">Fee Details</h3>
+
+  <div class="feeSummary">
+    <div class="feeCard total">
+      <h4>Total Fees</h4>
+      <p>₹95,000</p>
+    </div>
+
+    <div class="feeCard paid">
+      <h4>Paid Amount</h4>
+      <p>₹80,000</p>
+    </div>
+
+    <div class="feeCard due">
+      <h4>Due Amount</h4>
+      <p>₹15,000</p>
+    </div>
+  </div>
+</div>
+<div id="courses" class="sectionBox">
+  <h3 class="dashboardCardTitle">Registered Courses</h3>
+
+  <div class="courseList">
+    <div class="courseItem">
+      <span class="courseName">Data Structures</span>
+      <span class="courseTag">Core</span>
+    </div>
+
+    <div class="courseItem">
+      <span class="courseName">Operating Systems</span>
+      <span class="courseTag">Core</span>
+    </div>
+
+    <div class="courseItem">
+      <span class="courseName">DBMS</span>
+      <span class="courseTag">Core</span>
+    </div>
+
+    <div class="courseItem">
+      <span class="courseName">Artificial Intelligence</span>
+      <span class="courseTag">Advanced</span>
+    </div>
+
+    <div class="courseItem">
+      <span class="courseName">Computer Networks</span>
+      <span class="courseTag">Core</span>
+    </div>
+  </div>
+</div>
+
+<div id="marks" class="sectionBox">
+  <h3 class="dashboardCardTitle">Marks Overview</h3>
+
+  <div class="marksTable">
+    <div class="marksTableHead">
+      <div>Subject</div>
+      <div>Marks</div>
+      <div>Grade</div>
+    </div>
+
+    <div class="marksTableRow">
+      <div>Data Structures</div>
+      <div>85</div>
+      <div>A</div>
+    </div>
+
+    <div class="marksTableRow">
+      <div>Operating Systems</div>
+      <div>80</div>
+      <div>A</div>
+    </div>
+
+    <div class="marksTableRow">
+      <div>DBMS</div>
+      <div>88</div>
+      <div>A+</div>
+    </div>
+
+    <div class="marksTableRow">
+      <div>Artificial Intelligence</div>
+      <div>90</div>
+      <div>O</div>
+    </div>
+
+    <div class="marksTableRow">
+      <div>Computer Networks</div>
+      <div>84</div>
+      <div>A</div>
+    </div>
+  </div>
+</div>
+
+<div id="backlogs" class="sectionBox">
+  <h3 class="dashboardCardTitle">Backlogs Status</h3>
+
+  <div class="statusCard">
+    <span class="statusBadge success">No Active Backlogs</span>
+    <div class="statusText">
+      Great job! You currently have no active backlogs in this semester.
+      Keep maintaining your academic performance consistently.
+    </div>
+  </div>
+</div>
+
+<div id="timetable" class="sectionBox">
+  <h3 class="dashboardCardTitle">Weekly Timetable</h3>
+
+  <div class="modernTable">
+    <div class="modernTableHead">
+      <div>Day</div>
+      <div>Morning Session</div>
+      <div>Afternoon Session</div>
+    </div>
+
+    <div class="modernTableRow">
+      <div>Monday</div>
+      <div>Data Structures</div>
+      <div>Operating Systems</div>
+    </div>
+
+    <div class="modernTableRow">
+      <div>Tuesday</div>
+      <div>DBMS</div>
+      <div>Artificial Intelligence</div>
+    </div>
+
+    <div class="modernTableRow">
+      <div>Wednesday</div>
+      <div>Computer Networks</div>
+      <div>DBMS Lab</div>
+    </div>
+
+    <div class="modernTableRow">
+      <div>Thursday</div>
+      <div>Operating Systems</div>
+      <div>Artificial Intelligence Lab</div>
+    </div>
+
+    <div class="modernTableRow">
+      <div>Friday</div>
+      <div>Data Structures</div>
+      <div>Computer Networks</div>
+    </div>
+  </div>
+</div>
+
+<div id="exam" class="sectionBox">
+  <h3 class="dashboardCardTitle">Exam Details</h3>
+
+  <div class="examGrid">
+    <div class="examCard">
+      <h4>Mid Examinations</h4>
+      <p>Internal mid examinations for all core subjects will be conducted in the first half of the semester.</p>
+      <span class="examDate">March 10, 2026</span>
+    </div>
+
+    <div class="examCard">
+      <h4>Practical Examinations</h4>
+      <p>Lab and practical examinations will be conducted department-wise before final theory exams.</p>
+      <span class="examDate">April 28, 2026</span>
+    </div>
+
+    <div class="examCard">
+      <h4>Final Semester Examinations</h4>
+      <p>End semester theory examinations will begin as per university schedule and hall tickets must be collected before exams.</p>
+      <span class="examDate">May 25, 2026</span>
+    </div>
+  </div>
+</div>
+
+<div id="remarks" class="sectionBox">
+  <h3 class="dashboardCardTitle">Faculty Remarks</h3>
+
+  <div class="remarksBox">
+    <div class="remarksTitle">Performance Feedback</div>
+    <div class="remarksText">
+      Excellent academic performance and good classroom participation.
+      Attendance is strong and overall subject understanding is impressive.
+      Continue improving coding, problem-solving, and project presentation skills
+      to achieve even better results in the upcoming semester.
+    </div>
+    <span class="remarksFooter">Class Mentor Remark</span>
+  </div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
